@@ -32,7 +32,7 @@ I am a PhD candidate in Computer Science at the HKUST NLP Group, advised by Prof
 
 ## Publications
 
-See the [publications page](/publications/) for the collection. My publications are also listed below.
+See the [publications page]({{ '/publications/' | relative_url }}) for the collection. My publications are also listed below.
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**  
    Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. arXiv, 2025. First author.
